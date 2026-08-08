@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://natangarstea.github.io/submarine-hunt/sitemap.xml
